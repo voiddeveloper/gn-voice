@@ -105,7 +105,7 @@ ELLIPSIS_UNI_RE = re.compile(r"…+|·{3,}")
 BOLD_RE = re.compile(r"\*\*[^*]+\*\*")
 BULLET_LINE_RE = re.compile(r"^\s*([-*•]|\d+[.)])\s+")
 HEADING_LINE_RE = re.compile(r"^\s*#{1,6}\s+")
-HAPSYO_END_RE = re.compile(r"(습니다|습니까|ㅂ니다|ㅂ니까|시오|십시오)$")
+HAPSYO_END_RE = re.compile(r"(습니다|습니까|ᆸ니다|ᆸ니까|ㅂ니다|ㅂ니까|시오|십시오)$")  # ᆸ=U+11B8(조합용) — Kiwi EF 출력 형태. 호환 자모 ㅂ(U+3142)도 방어적으로 유지
 
 LINE_RHYTHM_KEYS = [
     "line_char_mean", "line_char_p50", "line_char_p90",
